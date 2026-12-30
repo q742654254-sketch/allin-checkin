@@ -339,3 +339,61 @@ body{
 .switch i{position:absolute;top:3px;left:3px;width:21px;height:21px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .switch.on{background:var(--accent)}
 .switch.on i{transform:translateX(19px)}
+
+
+/* ===== CoCo's Little Garden · cream & cozy visual refresh ===== */
+:root{
+  --accent:#D98B78;--accent-soft:rgba(217,139,120,.16);--accent-2:#F0B7A5;
+  --bg:#FFF8F0;--card:#FFFEFB;--card-2:#F8EEE4;
+  --text:#51433D;--sub:#9A877D;--line:#F0E3D8;
+  --ok:#83A88B;--warn:#D8A45F;--bad:#D77D75;--purple:#A58AB8;
+  --radius:23px;--shadow:0 9px 26px rgba(125,86,62,.09);
+}
+body{background:radial-gradient(ellipse at 12% 0%,#FFF0E5 0,transparent 38%),var(--bg)}
+.view{padding-left:16px;padding-right:16px;padding-top:calc(18px + var(--safe-t))}
+.card{border:1px solid rgba(210,177,153,.22)}
+.hero{
+ background:linear-gradient(135deg,#E9A58F 0%,#D9877D 55%,#C97973 100%);
+ border-radius:28px;padding:20px 18px 17px;
+ box-shadow:0 12px 28px rgba(194,119,105,.2)
+}
+.hero-title{font-size:22px;letter-spacing:-.4px}
+.hero-sub{opacity:.94}
+.hero::after{width:190px;height:190px;right:-62px;top:-74px;background:rgba(255,255,255,.14)}
+.hero::before{right:60px;bottom:-86px;width:145px;height:145px;background:rgba(255,255,255,.1)}
+.hero-progress .bar{height:9px;background:rgba(255,255,255,.3)}
+.hero-progress .bar i{background:#FFF8E9}
+.btn{border-radius:14px}
+.btn.primary{background:linear-gradient(135deg,#D98B78,#E7A98E);box-shadow:0 5px 13px rgba(217,139,120,.2)}
+.icon-btn{border-radius:14px}
+.section-title{font-size:15px;color:#70584D;margin-top:22px}
+.section-title .count{background:#F7E5D9;color:#C77C6B}
+.task-card{padding:14px 13px;border-radius:21px;margin-bottom:11px}
+.tc-icon{border-radius:16px}
+.cal-cell{border-radius:14px}
+.cal-cell.sel{border-color:#D98B78}
+.cal-cell.today{background:#F7E5D9;color:#B96E60}
+.cal-cell.s-done{background:#E8F1E7}
+.tabbar{background:rgba(255,253,249,.94);border-top:1px solid #F0E3D8;backdrop-filter:blur(18px)}
+.tabbar .tab{color:#A18E83}
+.tabbar .tab.on{color:#C77C6B}
+.sheet{background:#FFFEFB;border-radius:26px 26px 0 0}
+.field input,.field textarea,.field select{border-radius:14px;background:#FFF9F4;border-color:#EEDFD3}
+.chip{border-radius:999px}
+.chip.on{background:#F7E5D9;color:#B96E60;border-color:#EFD6C9}
+.garden-pet{
+ display:flex;align-items:center;gap:14px;margin-top:13px;padding:14px 16px;
+ border-radius:24px;background:linear-gradient(115deg,#F9E9D9,#F8EDE5 58%,#E9F0E2);
+ border:1px solid rgba(214,183,154,.24);box-shadow:0 8px 20px rgba(143,111,83,.07);
+ overflow:hidden;position:relative
+}
+.garden-pet::after{content:"✿  ·  ✧  ·  ❀";position:absolute;right:12px;bottom:7px;color:rgba(163,133,105,.3);font-size:14px;letter-spacing:5px}
+.garden-cat{
+ width:66px;height:66px;flex:none;display:grid;place-items:center;border-radius:21px;
+ background:linear-gradient(145deg,#FFFDF8,#EEDBCB);
+ box-shadow:inset 3px 3px 7px rgba(255,255,255,.9),inset -4px -5px 9px rgba(160,123,95,.13),0 7px 13px rgba(130,97,72,.12);
+ font-size:43px;filter:drop-shadow(0 4px 3px rgba(112,82,60,.14));transform:rotate(-4deg)
+}
+.garden-copy{min-width:0;position:relative;z-index:1}
+.garden-copy b{display:block;font-size:14px;color:#76584A;margin-bottom:3px}
+.garden-copy span{font-size:12px;color:#9A8173}
