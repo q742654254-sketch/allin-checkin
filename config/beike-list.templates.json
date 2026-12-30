@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "name": "全能打卡助手 · 倍刻List 清单模板库",
+  "groups": [
+    { "id": "g_health", "name": "健康", "icon": "🩺", "color": "#34C759" },
+    { "id": "g_study", "name": "学习", "icon": "📚", "color": "#5B8DEF" },
+    { "id": "g_work", "name": "工作", "icon": "💼", "color": "#FF9F0A" },
+    { "id": "g_hobby", "name": "爱好", "icon": "🎨", "color": "#AF52DE" },
+    { "id": "g_other", "name": "其他", "icon": "✨", "color": "#8E8E93" }
+  ],
+  "taskSchema": {
+    "id": "t_<随机>",
+    "name": "任务名称",
+    "icon": "emoji",
+    "groupId": "g_health | g_study | g_work | g_hobby | g_other",
+    "weight": "1~5 难度权重，影响积分与排序",
+    "priority": "high | mid | low",
+    "rule": {
+      "type": "daily | interval | weekly | custom",
+      "interval": "type=interval 时的间隔天数",
+      "weekdays": "type=weekly 时的星期数组，1=周一 … 7=周日",
+      "daysOfMonth": "type=custom 时的每月日期数组"
+    },
+    "startDate": "YYYY-MM-DD，早于该日期不计入统计",
+    "reminder": "HH:mm 或 null",
+    "targetDays": "可选，目标累计天数",
+    "enabled": true
+  },
+  "templates": [
+    {
+      "id": "tpl_self_discipline",
+      "name": "早起自律",
+      "icon": "🌅",
+      "desc": "5 个基础习惯，适合刚开始建立作息的人",
+      "tags": ["健康", "作息"],
+      "tasks": [
+        { "name": "早起 6:30", "icon": "🌅", "groupId": "g_health", "weight": 3, "priority": "high", "rule": { "type": "daily" }, "reminder": "06:30", "targetDays": 30 },
+        { "name": "早睡 23:00", "icon": "🌙", "groupId": "g_health", "weight": 2, "priority": "mid", "rule": { "type": "daily" }, "reminder": "22:45", "targetDays": 30 },
+        { "name": "喝水 8 杯", "icon": "💧", "groupId": "g_health", "weight": 1, "priority": "low", "rule": { "type": "daily" }, "reminder": "10:00", "targetDays": 21 },
+        { "name": "冥想 10 分钟", "icon": "🧘", "groupId": "g_health", "weight": 2, "priority": "mid", "rule": { "type": "daily" }, "reminder": "21:00", "targetDays": 21 },
+        { "name": "写日记", "icon": "📝", "groupId": "g_hobby", "weight": 2, "priority": "low", "rule": { "type": "daily" }, "reminder": "22:00", "targetDays": null }
+      ]
+    },
+    {
+      "id": "tpl_exam",
+      "name": "备考冲刺",
+      "icon": "📚",
+      "desc": "背单词 + 刷题 + 复盘，适合考试月",
+      "tags": ["学习"],
+      "tasks": [
+        { "name": "背单词 30 个", "icon": "🔤", "groupId": "g_study", "weight": 3, "priority": "high", "rule": { "type": "daily" }, "reminder": "07:30", "targetDays": 60 },
+        { "name": "刷题 20 道", "icon": "✍️", "groupId": "g_study", "weight": 4, "priority": "high", "rule": { "type": "daily" }, "reminder": "19:30", "targetDays": 60 },
+        { "name": "错题复盘", "icon": "🔍", "groupId": "g_study", "weight": 3, "priority": "mid", "rule": { "type": "weekly", "weekdays": [1, 3, 5, 7] }, "reminder": "21:30", "targetDays": null },
+        { "name": "精听 15 分钟", "icon": "🎧", "groupId": "g_study", "weight": 2, "priority": "mid", "rule": { "type": "interval", "interval": 2 }, "reminder": "20:00", "targetDays": null },
+        { "name": "阅读 30 分钟", "icon": "📖", "groupId": "g_study", "weight": 2, "priority": "low", "rule": { "type": "daily" }, "reminder": "22:00", "targetDays": null }
+      ]
+    },
+    {
+      "id": "tpl_fitness",
+      "name": "健身塑形",
+      "icon": "💪",
+      "desc": "有氧 + 力量 + 拉伸，隔日训练更科学",
+      "tags": ["健康", "运动"],
+      "tasks": [
+        { "name": "晨跑 5 公里", "icon": "🏃", "groupId": "g_health", "weight": 4, "priority": "high", "rule": { "type": "interval", "interval": 2 }, "reminder": "06:40", "targetDays": 30 },
+        { "name": "力量训练", "icon": "🏋️", "groupId": "g_health", "weight": 5, "priority": "high", "rule": { "type": "weekly", "weekdays": [2, 4, 6] }, "reminder": "19:00", "targetDays": null },
+        { "name": "拉伸 10 分钟", "icon": "🤸", "groupId": "g_health", "weight": 1, "priority": "low", "rule": { "type": "daily" }, "reminder": "21:00", "targetDays": null },
+        { "name": "蛋白质达标", "icon": "🥚", "groupId": "g_health", "weight": 2, "priority": "mid", "rule": { "type": "daily" }, "reminder": "12:00", "targetDays": null },
+        { "name": "步数 8000", "icon": "👟", "groupId": "g_health", "weight": 2, "priority": "low", "rule": { "type": "daily" }, "reminder": "20:30", "targetDays": null }
+      ]
+    },
+    {
+      "id": "tpl_reading",
+      "name": "阅读成长",
+      "icon": "🌱",
+      "desc": "输入 + 输出闭环，适合长期主义",
+      "tags": ["学习", "爱好"],
+      "tasks": [
+        { "name": "阅读 30 分钟", "icon": "📖", "groupId": "g_study", "weight": 2, "priority": "high", "rule": { "type": "daily" }, "reminder": "21:00", "targetDays": 100 },
+        { "name": "读书笔记", "icon": "🗒️", "groupId": "g_study", "weight": 3, "priority": "mid", "rule": { "type": "weekly", "weekdays": [3, 7] }, "reminder": "22:00", "targetDays": null },
+        { "name": "摘抄 3 句", "icon": "✒️", "groupId": "g_hobby", "weight": 1, "priority": "low", "rule": { "type": "daily" }, "reminder": null, "targetDays": null },
+        { "name": "听播客 1 期", "icon": "🎙️", "groupId": "g_hobby", "weight": 1, "priority": "low", "rule": { "type": "weekly", "weekdays": [6] }, "reminder": null, "targetDays": null }
+      ]
+    },
+    {
+      "id": "tpl_work",
+      "name": "职场高效",
+      "icon": "💼",
+      "desc": "每日三件事 + 番茄钟 + 复盘",
+      "tags": ["工作"],
+      "tasks": [
+        { "name": "今日三件事", "icon": "🎯", "groupId": "g_work", "weight": 3, "priority": "high", "rule": { "type": "weekly", "weekdays": [1, 2, 3, 4, 5] }, "reminder": "09:00", "targetDays": null },
+        { "name": "番茄钟 ×4", "icon": "🍅", "groupId": "g_work", "weight": 3, "priority": "mid", "rule": { "type": "weekly", "weekdays": [1, 2, 3, 4, 5] }, "reminder": "10:00", "targetDays": null },
+        { "name": "写日报", "icon": "📊", "groupId": "g_work", "weight": 2, "priority": "mid", "rule": { "type": "weekly", "weekdays": [1, 2, 3, 4, 5] }, "reminder": "18:00", "targetDays": null },
+        { "name": "收件箱清零", "icon": "📥", "groupId": "g_work", "weight": 1, "priority": "low", "rule": { "type": "weekly", "weekdays": [1, 2, 3, 4, 5] }, "reminder": "17:30", "targetDays": null },
+        { "name": "周复盘", "icon": "🧭", "groupId": "g_work", "weight": 4, "priority": "high", "rule": { "type": "custom", "daysOfMonth": [1, 15] }, "reminder": "20:00", "targetDays": null }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-card="rounded">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#5B8DEF">
+<title>全能打卡助手</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <main id="view" class="view"></main>
+  <nav id="tabbar" class="tabbar">
+    <button class="tab" data-tab="home"><i>🏠</i><span>今日</span></button>
+    <button class="tab" data-tab="calendar"><i>📅</i><span>日历</span></button>
+    <button class="tab" data-tab="list"><i>📋</i><span>清单</span></button>
+    <button class="tab" data-tab="stats"><i>📊</i><span>统计</span></button>
+    <button class="tab" data-tab="achievements"><i>🏆</i><span>成就</span></button>
+  </nav>
+</div>
+<div id="sheet-root"></div>
+<div id="toast-root"></div>
+<div id="confetti-root"></div>
+<script src="js/core.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
