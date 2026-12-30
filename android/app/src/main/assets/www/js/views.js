@@ -21,7 +21,7 @@ const Views = {
 
     let html = '<div class="hero card">' +
       '<div class="hero-row"><div>' +
-      '<div class="hero-title">全能打卡助手</div>' +
+      '<div class="hero-title">CoCo 的小花园</div>' +
       '<div class="hero-sub">' + today + ' ' + weekdayName(today) + ' · 今日完成 ' + finished + '/' + total + '</div>' +
       '</div><button class="icon-btn" data-act="open-settings">⚙️</button></div>' +
       '<div class="hero-progress"><div class="bar"><i style="width:' + rate + '%"></i></div><span>' + rate + '%</span></div>' +
@@ -30,6 +30,8 @@ const Views = {
       '<span class="hchip">🏆 成就 ' + achCount + '/' + ACHIEVEMENTS.length + '</span>' +
       '<span class="hchip">✅ 累计 ' + g.totalCheckins + ' 次</span>' +
       '</div></div>';
+
+    html += '<section class="garden-pet"><div class="garden-cat">🐈</div><div class="garden-copy"><b>CoCo 的小花园</b><span>每天完成一点点，花园就会慢慢长大 🌱</span></div></section>';
 
     /* 迷你日历 */
     html += '<div class="card mini-cal">' + this.calendarHead(Views._mc.y, Views._mc.m, 'mc') +
